@@ -1,0 +1,10 @@
+DROP TABLE widgets;
+DROP SEQUENCE widgets_id_seq;
+
+CREATE SEQUENCE widgets_id_seq START WITH 1 INCREMENT BY 1 NOCACHE NOCYCLE;
+
+CREATE TABLE widgets (
+    id NUMBER PRIMARY KEY,
+    name VARCHAR2(255),
+    purpose VARCHAR2(255)
+);
